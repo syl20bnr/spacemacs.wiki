@@ -1,0 +1,30 @@
+This page list the persons who can help on specific fields of *Spacemacs* :rocket:.
+
+-----
+
+/By putting your name here, you may be pinged for testing/helping on issues and in Gitter./
+
+-----
+
+* General
+
+| Domain      | Gurus           | Regular contributors who could help in this domain |
+|-------------+-----------------+----------------------------------------------------|
+| core        | syl20bnr, TheBB | justbur, nixmaniak, StreakyCobra                   |
+| keybindings | justbur         |                                                    |
+| wiki        | StreakyCobra    |                                                    |
+
+* Programming languages
+
+| Domain  | Gurus         | Regular contributors who could help for this language |
+|---------+---------------+-------------------------------------------------------|
+| go      | bogdanteleaga |                                                       |
+| haskell | d12frosted    |                                                       |
+| python  | cpaulik       |                                                       |
+|---------+---------------+-------------------------------------------------------|
+
+* Layers
+
+| Domain | Gurus        | Regular contributors who could help for this layer |
+|--------+--------------+----------------------------------------------------|
+| bepo   | StreakyCobra |                                                    |
