@@ -8,23 +8,23 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 
 * General
 
-| Domain      | Gurus           | Regular contributors who could help in this domain |
-|-------------+-----------------+----------------------------------------------------|
-| core        | syl20bnr, TheBB | justbur, nixmaniak, StreakyCobra                   |
-| keybindings | justbur         |                                                    |
-| wiki        | StreakyCobra    |                                                    |
+| Domain      | Gurus           | Regular contributors             |
+|-------------+-----------------+----------------------------------|
+| core        | syl20bnr, TheBB | justbur, nixmaniak, StreakyCobra |
+| keybindings | justbur         |                                  |
+| wiki        | StreakyCobra    |                                  |
 
 * Programming languages
 
-| Domain  | Gurus         | Regular contributors who could help for this language |
-|---------+---------------+-------------------------------------------------------|
-| go      | bogdanteleaga |                                                       |
-| haskell | d12frosted    |                                                       |
-| python  | cpaulik       |                                                       |
-|---------+---------------+-------------------------------------------------------|
+| Domain  | Gurus         | Regular contributors |
+|---------+---------------+----------------------|
+| go      | bogdanteleaga |                      |
+| haskell | d12frosted    |                      |
+| python  | cpaulik       |                      |
+|---------+---------------+----------------------|
 
 * Layers
 
-| Domain | Gurus        | Regular contributors who could help for this layer |
-|--------+--------------+----------------------------------------------------|
-| bepo   | StreakyCobra |                                                    |
+| Domain | Gurus        | Regular contributors |
+|--------+--------------+----------------------|
+| bepo   | StreakyCobra |                      |
