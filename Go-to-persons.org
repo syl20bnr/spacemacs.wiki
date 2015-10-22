@@ -8,11 +8,11 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 
 * General
 
-| Domain      | Gurus           | Regular contributors             |
-|-------------+-----------------+----------------------------------|
-| core        | syl20bnr, TheBB | justbur, nixmaniak, StreakyCobra |
-| keybindings | justbur         |                                  |
-| wiki        | StreakyCobra    |                                  |
+| Domain      | Gurus           | Regular contributors              |
+|-------------+-----------------+-----------------------------------|
+| core        | syl20bnr, TheBB | justbur, nixmaniack, StreakyCobra |
+| keybindings | justbur         |                                   |
+| wiki        | StreakyCobra    |                                   |
 
 * Programming languages
 
