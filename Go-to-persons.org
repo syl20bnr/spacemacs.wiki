@@ -24,6 +24,7 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 | haskell | d12frosted    |                      |
 | python  | cpaulik       |                      |
 | lisp    | kingcons      |                      |
+| ruby    | brandoncc     |                      |
 
 * Layers
 
