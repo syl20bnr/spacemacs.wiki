@@ -11,6 +11,7 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 | Domain      | Gurus           | Regular contributors              |
 |-------------+-----------------+-----------------------------------|
 | core        | syl20bnr, TheBB | justbur, nixmaniack, StreakyCobra |
+| helm        | tuhdo           |                                   |
 | keybindings | justbur         |                                   |
 | modeline    | TheBB           |                                   |
 | wiki        | StreakyCobra    |                                   |
