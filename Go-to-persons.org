@@ -23,6 +23,7 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 | go      | bogdanteleaga |                      |
 | haskell | d12frosted    |                      |
 | python  | cpaulik       |                      |
+| lisp    | kingcons      |                      |
 
 * Layers
 
