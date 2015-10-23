@@ -12,6 +12,7 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 |-------------+-----------------+-----------------------------------|
 | core        | syl20bnr, TheBB | justbur, nixmaniack, StreakyCobra |
 | keybindings | justbur         |                                   |
+| modeline    | TheBB           |                                   |
 | wiki        | StreakyCobra    |                                   |
 
 * Programming languages
@@ -21,10 +22,24 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 | go      | bogdanteleaga |                      |
 | haskell | d12frosted    |                      |
 | python  | cpaulik       |                      |
-|---------+---------------+----------------------|
 
 * Layers
 
-| Domain | Gurus        | Regular contributors |
-|--------+--------------+----------------------|
-| bepo   | StreakyCobra |                      |
+| Domain           | Gurus        | Regular contributors |
+|------------------+--------------+----------------------|
+| bepo             | StreakyCobra |                      |
+| chinese          | louy2        |                      |
+| ipython-notebook | CestDiego    |                      |
+| nixos            | CestDiego    |                      |
+| perspectives     | CestDiego    |                      |
+| ranger           | ralesi       |                      |
+
+* Upstream
+These people are /not/ regular contributors to Spacemacs, but maintain upstream
+packages on which we rely. They have been known to help us out. Try not to bother
+them /too/ much.
+
+| Package     | Maintainer    |
+|-------------+---------------|
+| Quelpa      | steckerhalter |
+| Use-package | jwigley       |
