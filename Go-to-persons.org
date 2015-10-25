@@ -18,13 +18,13 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 
 * Programming languages
 
-| Domain  | Gurus         | Regular contributors |
-|---------+---------------+----------------------|
-| go      | bogdanteleaga |                      |
-| haskell | d12frosted    |                      |
-| python  | cpaulik       |                      |
-| lisp    | kingcons      |                      |
-| ruby    |               | brandoncc            |
+| Domain  | Gurus         | Regular contributors  |
+|---------+---------------+-----------------------|
+| go      | bogdanteleaga |                       |
+| haskell | d12frosted    |                       |
+| python  | cpaulik       |                       |
+| lisp    | kingcons      |                       |
+| ruby    |               | brandoncc,robbyoconnor|
 
 * Layers
 
