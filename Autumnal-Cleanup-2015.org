@@ -28,14 +28,15 @@ Once checked, *all verified* issues have to be reported in [[http://example.com]
 
 * Flags
 
-| Flag                       | Used for                                                                                                          |
-|----------------------------+-------------------------------------------------------------------------------------------------------------------|
-| Valid                      | PR/issues that are still relevant.                                                                                |
-| Fixed                      | PR/issues that have already been fixed/merged.                                                                    |
-| Fixed in Develop           | PR/issues that have already been fixed/merged in develop branch.                                                  |
-| (NRA) Not Relevant Anymore | PR/issues that are not relevant anymore (for packages that are not used in current version, upstream fixes, etc…) |
-| Wontfix                    | PR/issues that were discussed and won't be fixed (not a bug, not enough used, etc…)                               |
-| Discussion Over            | PR/issues that had a discussion that ran over (debate reaches its end, agreement was not found, etc…)             |
-| No Response                | PR/issues that didn't receive any answer after a reasonable delay (~1 month)                                      |
-| Can't Reproduce            | PR/issues that you can't reproduce                                                                                |
-| Unsure                     | PR/issues that you are unsure about their state (fixed or not, discussion over or not, etc…)                      |
+| Flag                       | Used for                                                                                                           |
+|----------------------------+--------------------------------------------------------------------------------------------------------------------|
+| Valid                      | PR/issues that are still relevant.                                                                                 |
+| Fixed                      | PR/issues that have already been fixed/merged.                                                                     |
+| Fixed in Develop           | PR/issues that have already been fixed/merged in develop branch.                                                   |
+| Already closed             | PR/issues that were probably close in the meantime.                                                                |
+| (NRA) Not Relevant Anymore | PR/issues that are not relevant anymore (for packages that are not used in current version, upstream fixes, etc…). |
+| Wontfix                    | PR/issues that were discussed and won't be fixed (not a bug, not enough used, etc…).                               |
+| Discussion Over            | PR/issues that had a discussion that ran over (debate reaches its end, agreement was not found, etc…).             |
+| No Response                | PR/issues that didn't receive any answer after a reasonable delay (~1 month).                                      |
+| Can't Reproduce            | PR/issues that you can't reproduce.                                                                                |
+| Unsure                     | PR/issues that you are unsure about their state (fixed or not, discussion over or not, etc…).                      |
