@@ -44,5 +44,6 @@ them /too/ much.
 
 | Package     | Maintainer    |
 |-------------+---------------|
-| Quelpa      | steckerhalter |
-| Use-package | jwigley       |
+| quelpa      | steckerhalter |
+| use-package | jwigley       |
+| flycheck    | lunaryorn     |
