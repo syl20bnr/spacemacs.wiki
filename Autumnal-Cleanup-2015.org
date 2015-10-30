@@ -6,7 +6,7 @@ This will make the life easier for all persons using Spacemacs, from contributor
 
 * Workflow
 
-To avoid people looking at the same issues over and over, you should ask @StreakyCobra on Gitter for a list of issues to check, they will be selected randomly over the ones that haven't been yet assigned. You should precise the number of issues you want, and if you have any particular labels of interest. If you have already done the attributed ones, you can still ask for new ones :smile:. Assigned issues will be reserved for 2 weeks, unless they have been reported, in which case they will not be assigned anymore. So, also please report *valid* issues since we need to know which one has already been treated.
+To avoid people looking at the same issues over and over, you should ask @StreakyCobra on Gitter for a list of issues to check, they will be selected randomly over the ones that haven't been yet assigned. You should be precise with the number of issues you want, and if you have any particular labels of interest. If you have already done the attributed ones, you can still ask for new ones :smile:. Assigned issues will be reserved for 2 weeks, unless they have been reported, in which case they will not be assigned anymore. So, also please report *valid* issues since we need to know which one has already been treated.
 
 Once checked, *all verified* issues have to be reported in [[https://github.com/syl20bnr/spacemacs/issues/3549][this thread]], in the form of a checkboxed list with their associated [[#flags][Flags]]:
 
