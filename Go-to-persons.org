@@ -18,13 +18,21 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 
 * Programming languages
 
-| Domain  | Gurus         | Regular contributors  |
-|---------+---------------+-----------------------|
-| go      | bogdanteleaga |                       |
-| haskell | d12frosted    |                       |
-| python  | cpaulik       |                       |
-| lisp    | kingcons      |                       |
-| ruby    |               | brandoncc,robbyoconnor|
+| Domain  | Gurus         | Regular contributors    |
+|---------+---------------+-------------------------|
+| go      | bogdanteleaga |                         |
+| haskell | d12frosted    |                         |
+| lisp    | kingcons      |                         |
+| python  | cpaulik       |                         |
+| ruby    |               | brandoncc, robbyoconnor |
+
+* Installation-specific
+List of persons that will be happy to help on any installation-specific
+problems. (Keep this list sorted by OS first, Emacs version second)
+
+| Username     | OS        | Emacs Version      | Spacemacs version |
+|--------------+-----------+--------------------+-------------------|
+| StreakyCobra | Archlinux | 24.5.1 / 25.0.50.1 | Any               |
 
 * Layers
 
@@ -36,6 +44,7 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 | nixos            | CestDiego    |                      |
 | perspectives     | CestDiego    |                      |
 | ranger           | ralesi       |                      |
+| spell-checking   |              | StreakyCobra         |
 
 * Upstream
 These people are /not/ regular contributors to Spacemacs, but maintain upstream
@@ -44,6 +53,6 @@ them /too/ much.
 
 | Package     | Maintainer    |
 |-------------+---------------|
+| flycheck    | lunaryorn     |
 | quelpa      | steckerhalter |
 | use-package | jwiegley      |
-| flycheck    | lunaryorn     |
