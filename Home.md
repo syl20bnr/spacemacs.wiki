@@ -30,7 +30,3 @@ This section contains pages aiming to organize the community work.
 | ---           | ---                   | ---                                                                               |
 | :wrench:      | [[Go-to persons]]     | The  list of persons who are engaged and able to help in their specialized field. |
 | :fallen_leaf: | [[Autumnal Cleanup 2015]] | Organization of the autumnal cleaning 2015.                                       |
-
-***
-
-*From Spacemacs, with Love :heart:*
