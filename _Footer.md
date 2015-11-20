@@ -1,1 +1,1 @@
-*From Spacemacs, with Love :heart:*
+*From Spacemacs, with :heart:*
