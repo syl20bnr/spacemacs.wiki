@@ -12,7 +12,7 @@ This section gives links to the main Spacemacs documentation files. You should h
 
 
 | Page                                                                                      | Usage                                                         |
-| ---                                                                                       | ---                                                           | 
+| ---                                                                                       | ---                                                           |
 | [CONTRIBUTE](https://github.com/syl20bnr/spacemacs/blob/develop/doc/CONTRIBUTE.org)       | A guide explaining how to start contributing.                 |
 | [CONTRIBUTING](https://github.com/syl20bnr/spacemacs/blob/develop/CONTRIBUTING.md)        | The philosophical guidelines for contributing to the project. |
 | [CONVENTIONS](https://github.com/syl20bnr/spacemacs/blob/develop/doc/CONVENTIONS.org)     | The conventions used by Spacemacs.                            |
@@ -26,7 +26,8 @@ This section gives links to the main Spacemacs documentation files. You should h
 This section contains pages aiming to organize the community work.
 
 
-|               | Page                  | Usage                                                                             |
-| ---           | ---                   | ---                                                                               |
-| :wrench:      | [[Go-to persons]]     | The  list of persons who are engaged and able to help in their specialized field. |
+|               | Page                      | Usage                                                                             |
+| ---           | ---                       | ---                                                                               |
+| :wrench:      | [[Go-to persons]]         | The  list of persons who are engaged and able to help in their specialized field. |
 | :fallen_leaf: | [[Autumnal Cleanup 2015]] | Organization of the autumnal cleaning 2015.                                       |
+| <kbd>k</kbd>  | [[Keymaps guide]]         | Description of the keymaps organization.                                          |
