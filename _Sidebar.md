@@ -1,3 +1,5 @@
-:wrench:     [[Go-to persons]]
+:house: [[Home]]
+
+:wrench: [[Go-to persons]]
 
 <kbd>k</kbd> [[Keymaps guide]]
