@@ -1,3 +1,9 @@
+------
+
+/This cleanup is now over/ :end:
+
+------
+
 * Goal
 
 The :fallen_leaf: *Autumnal Cleanup 2015* consists of joining contributors' forces to go over the 600+ open PR/issues in order to close the ones that are not relevant anymore, fixed, or even dead.
