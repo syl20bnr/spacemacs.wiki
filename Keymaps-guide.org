@@ -5,47 +5,49 @@
 2. *Emulation mode keymaps*
    1. Non-evil emulation-mode-maps
       - Used to elevate minor mode maps
-      - /Command:/ =(evil-make-intercept-map map)=
       - /Examples:/
         - bind-map keys (not evil-keys) with override option
-        - also bind-key* puts things here
+        - also =bind-key*= puts things here
    2. Evil Intercept keymaps
       - Used to handle ESC in evil
-      - /Commands:/
-        - =evil-normal-state-local-map=
-        - =evil-insert-state-local-map=
+      - /Command:/ =(evil-make-intercept-map map)=
         - etc.
    3. Evil Local state keymap
       - Used by evil-leader
-      - /Command:/ =(evil-define-key state mode-map key def)=
+      - /Command:/ =(define-key evil-normal-state-local-map key def)=
+      - /Maps:/
+        - =evil-normal-state-local-map=
+        - =evil-insert-state-local-map=
       - /Example:/ currently used by bind-map for evil keys with override-mode-maps option (chosen to emulate evil-leader priority)
    4. Evil Auxiliary keymaps
       - Used to elevate minor mode maps
       - Used if you define minor-mode and evil-state specific keys (lots of examples)
-      - /Command:/ =(evil-make-overriding-map map)=
+      - /Command:/ =(evil-define-key state mode-map key def)=
       - /Example:/ bind-map evil-keys tied to a minor-mode
    5. Evil Overriding keymaps
       - Used to put minor mode maps ahead of evil global maps
-      - /Commands:/
-        - =(evil-global-set-key state key def)=
-        - =evil-normal-state-map=
-        - =evil-insert-state-map=
-        - etc.
+      - /Command:/ =(evil-make-overriding-map map)=
       - /Example:/ Dired-mode-map for example is here
    6. Evil Global state keymap
       - "most" of the vim keybindings are here
+      - /Commands:/
+        - =(evil-global-set-key state key def)=
+        - =(define-key evil-normal-state-map key def)=
+      - /Maps:/
+        - =evil-normal-state-map=
+        - =evil-insert-state-map=
+        - etc.
       - /Examples:/
         - bind-map evil-keys without override option
-   7. Evil Keymaps for other states
-      - No idea what this is, but it's mentioned in the evil source
 3. *Minor mode keymaps*
    - All the minor mode maps that are set up without using evil functionality
    - /Example:/ bind-map keys tied to minor-mode and major-mode
 4. *Local keymap*
-   - /Command:/ =local-set-key=
+   - /Command:/ =(local-set-key key def)=
    - /Example:/ major mode maps are here I believe
 5. *Global keymap*
-   - /Command:/ =global-set-key=
+   - /Command:/ =(global-set-key key def)=
+   - /Map:/ =global-map=
    - /Example:/ bind-map keys default location
 
 Thanks to @justbur for this guide.
