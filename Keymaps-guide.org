@@ -1,3 +1,5 @@
+This is the nearly complete hierarchy for Emacs keymaps when used with evil (vim emulation). Emacs will search for a binding for whatever key you press starting from the top and working down, until it finds a valid binding. That means a key can currently have multiple bindings, but only the one with the highest priority is ever used. You do not need to remember all of this, but it's helpful to have it here in case you can't figure out why the key you bound is not available. 
+
 1. *Overriding keymaps/overlay keymaps*
    - /Examples:/
      - magit section maps
