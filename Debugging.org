@@ -11,7 +11,7 @@ in an useful way.
  - [[#dummy-example-of-a-good-bug-report][Dummy example of a good bug report]]
 
 * How to make a great bug report
-A great :metal: bug report should contain:
+A great bug report :metal: should contain:
 
 - A description of your problem
 
