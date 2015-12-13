@@ -94,6 +94,18 @@ emacs --debug-init
 The =debug-on-error= mode stays activated after the initialization, so no need
 to use ~SPC t D~ afterward to debug errors.
 
+** If load time is a problem
+If part of the issue is the amount of time spacemacs takes to load, you can launch emacs with the command
+
+#+begin_src text
+emacs --debug-init --timed-requires
+#+end_src
+
+which will add a timer to all =require= and =load= statements. Any file that
+takes longer than 150ms (not configurable at the moment) to load will be logged
+in a buffer called =*load-times*=, which may help you narrow down the cause of
+the slow startup.
+
 * Get the backtrace
 After having enabled the =debug-on-error= mode, if an error occurs its backtrace
 will be accessible in the =*Backtrace*= buffer. This buffer shows-up after an
