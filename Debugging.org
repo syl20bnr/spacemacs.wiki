@@ -8,20 +8,43 @@ in an useful way.
  - [[#enable-debug][Enable debug]]
  - [[#enable-debug-at-initialization][Enable debug at initialization]]
  - [[#get-the-backtrace][Get the backtrace]]
+ - [[#dummy-example-of-a-good-bug-report][Dummy example of a good bug report]]
 
 * How to make a great bug report
 A great :metal: bug report should contain:
 
+- A description of your problem
+
 - The description of your system:
   - [[#get-the-description-of-your-installation][Get the description of your installation]]
 
-- A step-by-step reproduction guide
+- A step-by-step reproduction guide:
   - [[#make-a-step-by-step-reproduction-guide][Make a step-by-step reproduction guide]]
 
 - A backtrace (if relevant):
   - [[#enable-debug][Enable debug]]
   - [[#enable-debug-at-initialization][Enable debug at initialization]]
   - [[#get-the-backtrace][Get the backtrace]]
+
+This is a template you can use for reporting issues on Spacemacs:
+
+#+begin_src markdown
+#### Description
+DESCRIPTION OF THE PROBLEM
+
+#### Reproduction guide
+- REPRODUTION STEPS
+
+#### System Info
+REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
+
+#### Backtrace
+```text
+BACKTRACE IF RELEVANT
+```
+#+end_src
+
+You can see an example of it [[#dummy-example-of-a-good-bug-report][at the end of this page]].
 
 * Get the description of your installation
 The versions of software your are using can be obtained by pressing ~SPC h d s~
@@ -76,11 +99,58 @@ After having enabled the =debug-on-error= mode, if an error occurs its backtrace
 will be accessible in the =*Backtrace*= buffer. This buffer shows-up after an
 error. If it is not the case you can access it with ~SPC b b~ or ~M-m b b~.
 
-In order to get this buffer content, you can use ~SPC b Y~ or ~M-m b Y~, what
-will copy the buffers content in the system clipboard. You can paste it directly
-on Github issues between triple backquotes =```=. If the content is too long, or
-for sharing it on =gitter=, it's recommended to use a pastebin service.
+In order to get this buffer content, you can use ~M-m b Y~, what will copy the
+buffers content in the system clipboard. You can paste it directly on Github
+issues between triple backquotes =```=. If the content is too long, or for
+sharing it on =gitter=, it's recommended to use a pastebin service.
 
-Note: If you have the `github` layer enabled, you can use ~SPC g g b~ or ~M-m g
-g b~ to directly send the content of the buffer to a gist and get back it's URL.
-The URL is copied to the system clipboard so you can directly use it.
+Note: If you have the `github` layer enabled, you can use ~M-m g g b~ to
+directly send the content of the buffer to a gist and get back it's URL. The URL
+is copied to the system clipboard so you can directly use it.
+
+* Dummy example of a good bug report
+
+#+begin_src markdown
+#### Description
+Searching next/previous element in vim-mode with `n` and `N` are not working.
+
+#### Reproduction guide
+- Start emacs
+- Open the `.spacemacs` file with `SPC f e d`
+- Search for the "dotspacemacs" with `/ dotspacemacs RET`
+- Notice `n` and `N` are not working
+
+#### System Info
+- OS: gnu/linux
+- Emacs: 24.5.1
+- Spacemacs: 0.105.0
+- Spacemacs branch: contrib/bepo (rev. cc4b324)
+- Distribution: spacemacs
+- Layers:
+```elisp
+(asciidoc auto-completion better-defaults c-c++ clojure colors command-log deft dockerfile
+              (elfeed :variables rmh-elfeed-org-files
+                      (list "~/org/elfeed.org"))
+              emacs-lisp emoji erc ess evil-cleverparens extra-langs finance git github haskell html ipython-notebook javascript latex markdown mu4e no-dots ocaml org pandoc python ranger restclient ruby semantic shell shell-scripts speed-reading
+              (spell-checking :variables spell-checking-enable-auto-dictionary t)
+              syntax-checking themes-megapack theming typography
+              (version-control :variables version-control-diff-tool 'diff-hl)
+              yaml)
+```
+
+#### Backtrace
+```text
+Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mode-map-prefix' is defined")
+  signal(error ("Don't know where `evil-lisp-state-major-mode-map-prefix' is defined"))
+  error("Don't know where `%s' is defined" evil-lisp-state-major-mode-map-prefix)
+  find-function-search-for-symbol(evil-lisp-state-major-mode-map-prefix nil nil)
+  find-function-noselect(evil-lisp-state-major-mode-map-prefix)
+  find-definition-noselect(evil-lisp-state-major-mode-map-prefix nil)
+  find-function-do-it(evil-lisp-state-major-mode-map-prefix nil switch-to-buffer)
+  find-function(evil-lisp-state-major-mode-map-prefix)
+  helm-descbinds-action:find-func(("SPC k" . evil-lisp-state-major-mode-map-prefix))
+  helm-execute-selection-action-1()
+  helm-execute-selection-action()
+```
+
+#+end_src
