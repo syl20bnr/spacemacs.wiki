@@ -28,7 +28,7 @@ A great bug report :metal: should contain:
 
 This is a template you can use for reporting issues on Spacemacs:
 
-#+begin_verse
+#+begin_src text
 #### Description
 DESCRIPTION OF THE PROBLEM
 
@@ -42,7 +42,7 @@ REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
 ```text
 BACKTRACE IF RELEVANT
 ```
-#+end_verse
+#+end_src
 
 You can see an example of it [[#dummy-example-of-a-good-bug-report][at the end of this page]].
 
@@ -110,7 +110,7 @@ is copied to the system clipboard so you can directly use it.
 
 * Dummy example of a good bug report
 
-#+begin_verse
+#+begin_src text
 #### Description
 Searching next/previous element in vim-mode with `n` and `N` are not working.
 
@@ -152,4 +152,5 @@ Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mo
   helm-execute-selection-action-1()
   helm-execute-selection-action()
 ```
-#+end_verse
+
+#+end_src
