@@ -33,13 +33,13 @@ This is a template you can use for reporting issues on Spacemacs:
 DESCRIPTION OF THE PROBLEM
 
 #### Reproduction guide
-- REPRODUTION STEPS
+- REPRODUCTION STEPS
 
 #### System Info
 REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
 
 #### Backtrace
-```
+```text
 BACKTRACE IF RELEVANT
 ```
 #+end_src
@@ -139,7 +139,7 @@ Searching next/previous element in vim-mode with `n` and `N` are not working.
 ```
 
 #### Backtrace
-```
+```text
 Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mode-map-prefix' is defined")
   signal(error ("Don't know where `evil-lisp-state-major-mode-map-prefix' is defined"))
   error("Don't know where `%s' is defined" evil-lisp-state-major-mode-map-prefix)
