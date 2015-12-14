@@ -22,7 +22,6 @@ This is the nearly complete hierarchy for Emacs keymaps when used with evil (vim
         - =evil-insert-state-local-map=
       - /Example:/ currently used by bind-map for evil keys with override-mode-maps option (chosen to emulate evil-leader priority)
    4. Evil Auxiliary keymaps
-      - Used to elevate minor mode maps
       - Used if you define minor-mode and evil-state specific keys (lots of examples)
       - /Command:/ =(evil-define-key state mode-map key def)=
       - /Example:/ bind-map evil-keys tied to a minor-mode
