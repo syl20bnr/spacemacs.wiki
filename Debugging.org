@@ -29,6 +29,9 @@ A great bug report :metal: should contain:
 
 This is a template you can use for reporting issues on Spacemacs:
 
+/Note: Triple backquotes are not showing up because of some wiki parsing issues.
+Don't forget to add them around the backtrace./
+
 #+begin_src text
 #### Description
 DESCRIPTION OF THE PROBLEM
@@ -123,6 +126,9 @@ directly send the content of the buffer to a gist and get back it's URL. The URL
 is copied to the system clipboard so you can directly use it.
 
 * Dummy example of a good bug report
+
+/Note: Triple backquotes are not showing up because of some wiki parsing issues.
+Don't forget to add them around the backtrace./
 
 #+begin_src text
 #### Description
