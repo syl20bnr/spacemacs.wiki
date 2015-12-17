@@ -34,6 +34,7 @@ This is a template you can use for reporting issues on Spacemacs:
 DESCRIPTION OF THE PROBLEM
 
 #### Reproduction guide
+- Start Emacs
 - REPRODUCTION STEPS
 
 #### System Info
@@ -64,7 +65,7 @@ appears. It should look like a bullet-points list, beginning with "Start emacs".
 
 This is a good example:
 
-- Start emacs
+- Start Emacs
 - Open the `.spacemacs` file with ~SPC f e d~
 - Search for the "dotspacemacs" with ~/ dotspacemacs RET~
 - Notice ~n~ and ~N~ are not working
@@ -128,7 +129,7 @@ is copied to the system clipboard so you can directly use it.
 Searching next/previous element in vim-mode with `n` and `N` are not working.
 
 #### Reproduction guide
-- Start emacs
+- Start Emacs
 - Open the `.spacemacs` file with `SPC f e d`
 - Search for the "dotspacemacs" with `/ dotspacemacs RET`
 - Notice `n` and `N` are not working
