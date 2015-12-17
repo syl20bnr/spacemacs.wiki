@@ -40,9 +40,9 @@ DESCRIPTION OF THE PROBLEM
 REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
 
 #### Backtrace
-\```text
+```text
 BACKTRACE IF RELEVANT
-\```
+```
 #+end_src
 
 You can see an example of it [[#dummy-example-of-a-good-bug-report][at the end of this page]].
@@ -152,7 +152,7 @@ Searching next/previous element in vim-mode with `n` and `N` are not working.
 ```
 
 #### Backtrace
-\```text
+```text
 Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mode-map-prefix' is defined")
   signal(error ("Don't know where `evil-lisp-state-major-mode-map-prefix' is defined"))
   error("Don't know where `%s' is defined" evil-lisp-state-major-mode-map-prefix)
@@ -164,6 +164,5 @@ Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mo
   helm-descbinds-action:find-func(("SPC k" . evil-lisp-state-major-mode-map-prefix))
   helm-execute-selection-action-1()
   helm-execute-selection-action()
-\```
-
+```
 #+end_src
