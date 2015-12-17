@@ -7,6 +7,7 @@ in an useful way.
  - [[#make-a-step-by-step-reproduction-guide][Make a step-by-step reproduction guide]]
  - [[#enable-debug][Enable debug]]
  - [[#enable-debug-at-initialization][Enable debug at initialization]]
+   - [[#if-load-time-is-a-problem][If load time is a problem]]
  - [[#get-the-backtrace][Get the backtrace]]
  - [[#dummy-example-of-a-good-bug-report][Dummy example of a good bug report]]
 
