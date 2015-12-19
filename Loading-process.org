@@ -1,6 +1,6 @@
 Here is in details the Spacemacs loading process:
 
-1. Collect data
+1. *Collect data*
 
    - load used layer files defining the functions they contain, this is done in
      the order of the used layer list in the user dotfile (so a user can put its
@@ -13,7 +13,7 @@ Here is in details the Spacemacs loading process:
      - we gather a list of pre-init and post-init functions for each package
    - sort the package list alphabetically
 
-2. Install missing packages
+2. *Install missing packages*
 
    - for each package in the list built previously we check if they are
      installed
@@ -21,14 +21,14 @@ Here is in details the Spacemacs loading process:
      - if the package has no owner (ie it has only a list of post-init
        functions) don't install it
 
-3. Configure packages
+3. *Configure packages*
 
    - for each package with a owner
      - call pre-init functions
      - call the init function
      - call post-init functions
 
-4. Uninstall not used packages
+4. *Uninstall not used packages*
 
    - collect the list of installed packages that are not used
    - desinstall them
