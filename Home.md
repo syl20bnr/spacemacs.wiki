@@ -26,9 +26,10 @@ This section gives links to the main Spacemacs documentation files. You should h
 This section contains pages aiming to organize the community work.
 
 
-|               | Page                          | Usage                                                                             |
-| ---           | ---                           | ---                                                                               |
-| :wrench:      | [[Go-to persons]]             | The list of persons who are engaged and able to help in their specialized field.  |
-| <kbd>k</kbd>  | [[Keymaps guide]]             | Description of the keymaps organization.                                          |
-| :eyeglasses:  | [[Debugging]]                 | Useful information about debugging and reporting.                                 |
-| :fallen_leaf: | ~~[[Autumnal Cleanup 2015]]~~ | ~~Organization of the autumnal cleaning 2015.~~                                   |
+|                           | Page                          | Usage                                                                             |
+| ---                       | ---                           | ---                                                                               |
+| :wrench:                  | [[Go-to persons]]             | The list of persons who are engaged and able to help in their specialized field.  |
+| :arrows_counterclockwise: | [[Loading process]]           | Explanation about the Spacemacs loading process                                   |
+| <kbd>k</kbd>              | [[Keymaps guide]]             | Description of the keymaps organization.                                          |
+| :eyeglasses:              | [[Debugging]]                 | Useful information about debugging and reporting.                                 |
+| :fallen_leaf:             | ~~[[Autumnal Cleanup 2015]]~~ | ~~Organization of the autumnal cleaning 2015.~~                                   |
