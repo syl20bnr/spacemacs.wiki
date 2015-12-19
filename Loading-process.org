@@ -33,7 +33,7 @@ Here is in details the Spacemacs loading process:
    - collect the list of installed packages that are not used
    - desinstall them
 
-## Important remarks:
+*Important remarks:*
 
 - Spacemacs does not load all the layers at startup, it only loads the used
   ones. Only when the user invokes helm-spacemacs to introspect all the layers
