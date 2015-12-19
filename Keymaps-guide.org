@@ -51,4 +51,4 @@ This is the nearly complete hierarchy for Emacs keymaps when used with evil (vim
    - /Map:/ =global-map=
    - /Example:/ bind-map keys default location
 
-Thanks to @justbur for this guide.
+Thanks to @justbur for [[https://github.com/syl20bnr/spacemacs/issues/4063#issuecomment-162983365][this guide]].
