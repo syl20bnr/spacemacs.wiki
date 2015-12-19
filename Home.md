@@ -12,13 +12,12 @@ Welcome to the **Spacemacs** :rocket: wiki!
 
 This section contains pages aiming to organize the community work.
 
-
-|                           | Page                          | Usage                                                                             |
-| ---                       | ---                           | ---                                                                               |
-| :wrench:                  | [[Go-to persons]]             | The list of persons who are engaged and able to help in their specialized field.  |
-| :arrows_counterclockwise: | [[Loading process]]           | Explanation about the Spacemacs loading process                                   |
-| <kbd>k</kbd>              | [[Keymaps guide]]             | Description of the keymaps organization.                                          |
-| :eyeglasses:              | [[Debugging]]                 | Useful information about debugging and reporting.                                 |
+|                           | Page                | Usage                                                                            |
+| ---                       | ---                 | ---                                                                              |
+| :wrench:                  | [[Go-to persons]]   | The list of persons who are engaged and able to help in their specialized field. |
+| :arrows_counterclockwise: | [[Loading process]] | Explanation about the Spacemacs loading process                                  |
+| <kbd>k</kbd>              | [[Keymaps guide]]   | Description of the keymaps organization.                                         |
+| :eyeglasses:              | [[Debugging]]       | Useful information about debugging and reporting.                                |
 
 # Contributing documentation
 
@@ -37,6 +36,6 @@ have a quick look at all of these if you want to start contributing.
 
 # Old pages
 
-|                           | Page                          | Usage                                                                             |
-| ---                       | ---                           | ---                                                                               |
-| :fallen_leaf:             | ~~[[Autumnal Cleanup 2015]]~~ | ~~Organization of the autumnal cleaning 2015.~~                                   |
+|               | Page                      | Usage                                       |
+| ---           | ---                       | ---                                         |
+| :fallen_leaf: | [[Autumnal Cleanup 2015]] | Organization of the autumnal cleaning 2015. |
