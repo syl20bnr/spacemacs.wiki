@@ -1,4 +1,6 @@
-Here is in details the Spacemacs loading process:
+This page give information about the Spacemacs loading process.
+
+* Steps
 
 1. Collect data
 
@@ -33,7 +35,7 @@ Here is in details the Spacemacs loading process:
    - collect the list of installed packages that are not used
    - desinstall them
 
-## Important remarks:
+* Important remarks:
 
 - Spacemacs does not load all the layers at startup, it only loads the used
   ones. Only when the user invokes helm-spacemacs to introspect all the layers
@@ -58,5 +60,7 @@ Here is in details the Spacemacs loading process:
   add flycheck in the language layers and hook it in a post-init function, so
   when one looks at the package list of a given language they can quickly see if
   flycheck is supported or not (if it is then it will be listed in the list).
+
+* Author
 
 Thanks to @syl20bnr for [[https://github.com/dvcrn/proton/issues/50#issuecomment-165681476][this explanation]].
