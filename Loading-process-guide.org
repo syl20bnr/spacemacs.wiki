@@ -1,3 +1,9 @@
+-----
+
+/This page should be merged into the [[https://github.com/syl20bnr/spacemacs/blob/develop/doc/LAYERS.org#the-spacemacs-loading-process][`LAYERS.org` existing documentation]]./
+
+-----
+
 Here is in details the Spacemacs loading process:
 
 1. *Collect data*
