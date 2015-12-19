@@ -1,4 +1,4 @@
-Welcome to the **Spacemacs** :rocket: wiki!
+Welcome to the **Spacemacs** <img src="https://cdn.rawgit.com/syl20bnr/spacemacs/442d025779da2f62fc86c2082703697714db6514/assets/spacemacs-badge.svg" alt="logo" height="1em"> wiki!
 
 ***
 
