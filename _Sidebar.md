@@ -2,7 +2,7 @@
 
 :wrench: [[Go-to persons]]
 
-:arrows_counterclockwise: [[Loading process]]
+:arrows_counterclockwise: [[Loading process guide]]
 
 <kbd>k</kbd> [[Keymaps guide]]
 
