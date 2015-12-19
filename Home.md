@@ -19,7 +19,6 @@ This section contains pages aiming to organize the community work.
 | :arrows_counterclockwise: | [[Loading process]]           | Explanation about the Spacemacs loading process                                   |
 | <kbd>k</kbd>              | [[Keymaps guide]]             | Description of the keymaps organization.                                          |
 | :eyeglasses:              | [[Debugging]]                 | Useful information about debugging and reporting.                                 |
-| :fallen_leaf:             | ~~[[Autumnal Cleanup 2015]]~~ | ~~Organization of the autumnal cleaning 2015.~~                                   |
 
 # Contributing documentation
 
@@ -35,3 +34,9 @@ have a quick look at all of these if you want to start contributing.
 | [FAQ](https://github.com/syl20bnr/spacemacs/blob/develop/doc/FAQ.org)                     | The FAQ with commonly asked questions.                        |
 | [LAYERS](https://github.com/syl20bnr/spacemacs/blob/develop/doc/LAYERS.org)               | Tutorial and presentation of configuration layers.            |
 | [QUICK_START](https://github.com/syl20bnr/spacemacs/blob/develop/doc/QUICK_START.org)     | A quick start explaining important concepts of Spacemacs.     |
+
+# Old pages
+
+|                           | Page                          | Usage                                                                             |
+| ---                       | ---                           | ---                                                                               |
+| :fallen_leaf:             | ~~[[Autumnal Cleanup 2015]]~~ | ~~Organization of the autumnal cleaning 2015.~~                                   |
