@@ -27,7 +27,7 @@ have a quick look at all of these if you want to start contributing.
 | Page                                                                                      | Usage                                                         |
 | ---                                                                                       | ---                                                           |
 | [CONTRIBUTE](https://github.com/syl20bnr/spacemacs/blob/develop/doc/CONTRIBUTE.org)       | A guide explaining how to start contributing.                 |
-| [CONTRIBUTING](https://github.com/syl20bnr/spacemacs/blob/develop/CONTRIBUTING.md)        | The philosophical guidelines for contributing to the project. |
+| [CONTRIBUTING](https://github.com/syl20bnr/spacemacs/blob/doc/develop/CONTRIBUTING.md)        | The philosophical guidelines for contributing to the project. |
 | [CONVENTIONS](https://github.com/syl20bnr/spacemacs/blob/develop/doc/CONVENTIONS.org)     | The conventions used by Spacemacs.                            |
 | [DOCUMENTATION](https://github.com/syl20bnr/spacemacs/blob/develop/doc/DOCUMENTATION.org) | The general – and hopefully complete – documentation.         |
 | [FAQ](https://github.com/syl20bnr/spacemacs/blob/develop/doc/FAQ.org)                     | The FAQ with commonly asked questions.                        |
