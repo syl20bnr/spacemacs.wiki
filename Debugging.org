@@ -136,13 +136,17 @@ Don't forget to add them around the backtrace./
 
 #+begin_src text
 #### Description
-Searching next/previous element in vim-mode with `n` and `N` are not working.
+Searching next/previous elements in vim-mode with `n` and `N` are not working.
 
 #### Reproduction guide
 - Start Emacs
+- Be sure to use `vim` editing mode
 - Open the `.spacemacs` file with `SPC f e d`
-- Search for the "dotspacemacs" with `/ dotspacemacs RET`
-- Notice `n` and `N` are not working
+- Search for the "dotspacemacs" expression with `/ dotspacemacs RET`
+
+I observe `n` and `N` are not having any effect.
+
+I expect `n` to search the next occurence of an expression, and `N` to search the previous one.
 
 #### System Info
 - OS: gnu/linux
