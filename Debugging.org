@@ -21,6 +21,7 @@ A great bug report :metal: should contain:
 
 - A step-by-step reproduction guide:
   - [[#make-a-step-by-step-reproduction-guide][Make a step-by-step reproduction guide]]
+  - Describe the observed and expected behaviours
 
 - A backtrace (if relevant):
   - [[#enable-debug][Enable debug]]
@@ -39,6 +40,10 @@ DESCRIPTION OF THE PROBLEM
 #### Reproduction guide
 - Start Emacs
 - REPRODUCTION STEPS
+
+DESCRIPTION OF THE OBSERVED BEHAVIOUR
+
+DESCRIPTION OF THE EXPECTED BEHAVIOUR
 
 #### System Info
 REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
