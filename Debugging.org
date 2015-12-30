@@ -49,9 +49,8 @@ DESCRIPTION OF THE EXPECTED BEHAVIOUR
 REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
 
 #### Backtrace
-```text
-BACKTRACE IF RELEVANT
-```
+BACKTRACE IF RELEVANT; PUT IT BETWEEN TRIPLE BACKQUOTES
+
 #+end_src
 
 You can see an example of it [[#dummy-example-of-a-good-bug-report][at the end of this page]].
@@ -152,7 +151,6 @@ Searching next/previous element in vim-mode with `n` and `N` are not working.
 - Spacemacs branch: contrib/bepo (rev. cc4b324)
 - Distribution: spacemacs
 - Layers:
-```elisp
 (asciidoc auto-completion better-defaults c-c++ clojure colors command-log deft dockerfile
               (elfeed :variables rmh-elfeed-org-files
                       (list "~/org/elfeed.org"))
@@ -161,10 +159,8 @@ Searching next/previous element in vim-mode with `n` and `N` are not working.
               syntax-checking themes-megapack theming typography
               (version-control :variables version-control-diff-tool 'diff-hl)
               yaml)
-```
 
 #### Backtrace
-```text
 Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mode-map-prefix' is defined")
   signal(error ("Don't know where `evil-lisp-state-major-mode-map-prefix' is defined"))
   error("Don't know where `%s' is defined" evil-lisp-state-major-mode-map-prefix)
@@ -176,5 +172,4 @@ Debugger entered--Lisp error: (error "Don't know where `evil-lisp-state-major-mo
   helm-descbinds-action:find-func(("SPC k" . evil-lisp-state-major-mode-map-prefix))
   helm-execute-selection-action-1()
   helm-execute-selection-action()
-```
 #+end_src
