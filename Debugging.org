@@ -34,6 +34,7 @@ This is a template you can use for reporting issues on Spacemacs:
 Don't forget to add them around the backtrace./
 
 #+begin_src text
+<PLEASE REPLACE ALL UPPERCASE EXPRESSIONS AND DELETE THIS LINE>
 #### Description
 DESCRIPTION OF THE PROBLEM
 
@@ -41,8 +42,10 @@ DESCRIPTION OF THE PROBLEM
 - Start Emacs
 - REPRODUCTION STEPS
 
+*Observed behaviour:*
 DESCRIPTION OF THE OBSERVED BEHAVIOUR
 
+*Expected behaviour:*
 DESCRIPTION OF THE EXPECTED BEHAVIOUR
 
 #### System Info
@@ -50,7 +53,6 @@ REPLACE THIS SECTION BY THE OUTPUT OF `SPC h d s`
 
 #### Backtrace
 BACKTRACE IF RELEVANT; PUT IT BETWEEN TRIPLE BACKQUOTES
-
 #+end_src
 
 You can see an example of it [[#dummy-example-of-a-good-bug-report][at the end of this page]].
@@ -144,8 +146,10 @@ Searching next/previous elements in vim-mode with `n` and `N` are not working.
 - Open the `.spacemacs` file with `SPC f e d`
 - Search for the "dotspacemacs" expression with `/ dotspacemacs RET`
 
+*Observed behaviour:*
 I observe `n` and `N` are not having any effect.
 
+*Expected behaviour:*
 I expect `n` to search the next occurence of an expression, and `N` to search the previous one.
 
 #### System Info
