@@ -1,5 +1,3 @@
-* Hybrid Editing Style Changes
-
 The implementation of hybrid editing style recently changed to become simpler and easier to maintain. This will affect how key bindings are configured. Here is how to translate your personal configuration to the new style. 
 
 | Old Command | New Command |
