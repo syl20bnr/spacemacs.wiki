@@ -21,5 +21,5 @@ Because of these different usages, a strong organization is required. For this, 
 | White | Miscellaneous |
 | Teal | Status for fixed issues  |
 | Orange | Status for on hold issues |
-| Gray | Status for issues not relevant |
+| Gray | Status for not important issues |
 | Light violet | Status for propositions |
