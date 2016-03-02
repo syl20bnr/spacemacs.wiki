@@ -6,6 +6,8 @@ Spacemacs uses GitHub for the project management. GitHub issues are used for 3 d
 
 Because of these different usages, a high level of organization is needed.
 
+If an issue is reporting a *bug* within Spacemacs and is using the reporting template, it goes in the "Bug tracker" category. If it is a question, an unidentified problem, an idea, a proposition, an enhancement, or anything else, it goes in the "Forum" category. Finally issue that are clearly discussion between contributors about features of Spacemacs, or the ones which derive to a discussion, goes in the "Mailing list" category.
+
 ## Rules
 
 Here are some general rules about Spacemacs project management:
