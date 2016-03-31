@@ -104,7 +104,7 @@ As is often the case, the maintainers might offer feedback on your pull request 
 
     From the command line, type `git commit --amend` to achieve the same result as above.
 
-5. It is advised to ensure your `fix/spacemacs-home-buffer-bookmarks-jump` branch is up-to-date with `upstream/develop` before updating the pull request. This can be done by typing `F` in the `magit-status` buffer, then typing `r`, followed by `e`. In the popup that appears, type `upstream/develop` to rebase your current branch with changes from `upstram/develop`. This will pull all changes from `upstream/develop`, first apply them locally, and then apply your most recent commit from the above step on top of it.
+5. It is advised to ensure your `fix/spacemacs-home-buffer-bookmarks-jump` branch is up-to-date with `upstream/develop` before updating the pull request. This can be done by typing `F` in the `magit-status` buffer, then typing `r`, followed by `e`. In the popup that appears, type `upstream/develop` to rebase your current branch with changes from `upstream/develop`. This will pull all changes from `upstream/develop`, first apply them locally, and then apply your most recent commit from the above step on top of it.
 
     From the command line, type `git pull --rebase upstream develop` for the same result.
 
