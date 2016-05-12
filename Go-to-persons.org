@@ -39,17 +39,17 @@ problems. (Keep this list sorted by OS first, Emacs version second)
 
 * Layers
 
-| Domain           | Gurus        | Regular contributors |
-|------------------+--------------+----------------------|
-| bepo             | StreakyCobra |                      |
-| chinese          | louy2        |                      |
-| ipython-notebook | CestDiego    |                      |
-| nixos            | CestDiego    |                      |
-| perspectives     | CestDiego    |                      |
-| ranger           | ralesi       |                      |
-| vinegar          | ralesi       |                      |
-| unimpaired       | ralesi       |                      |
-| spell-checking   |              | StreakyCobra         |
+| Domain            | Gurus        | Regular contributors |
+|-------------------+--------------+----------------------|
+| bepo              | StreakyCobra |                      |
+| chinese           | louy2        |                      |
+| ipython-notebook  | CestDiego    |                      |
+| nixos             | CestDiego    |                      |
+| ranger            | ralesi       |                      |
+| vinegar           | ralesi       |                      |
+| unimpaired        | ralesi       |                      |
+| spacemacs-layouts | CestDiego    | bmag                 |
+| spell-checking    |              | StreakyCobra         |
 
 * Upstream
 These people are /not/ regular contributors to Spacemacs, but maintain upstream
