@@ -32,7 +32,6 @@ have a quick look at all of these if you want to start contributing.
 | [FAQ](https://github.com/syl20bnr/spacemacs/blob/develop/doc/FAQ.org)                     | The FAQ with commonly asked questions.                        |
 | [LAYERS](https://github.com/syl20bnr/spacemacs/blob/develop/doc/LAYERS.org)               | Tutorial and presentation of configuration layers.            |
 | [QUICK_START](https://github.com/syl20bnr/spacemacs/blob/develop/doc/QUICK_START.org)     | A quick start explaining important concepts of Spacemacs.     |
-| [CREATING_A_PULL_REQUEST](https://github.com/syl20bnr/spacemacs/wiki/Beginner's-Guide-to-Contributing-a-Pull-Request-to-Spacemacs) | A Beginner's Guide to Contributing a Pull Request to Spacemacs      |
 
 # Old pages
 
