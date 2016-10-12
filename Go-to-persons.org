@@ -34,7 +34,7 @@ problems. (Keep this list sorted by OS first, Emacs version second)
 | Username     | OS         | Emacs Version                     | Spacemacs version |
 |--------------+------------+-----------------------------------+-------------------|
 | StreakyCobra | Archlinux  | 24.5.1 / 25.0.50.1                | Any               |
-| d12frosted   | OS X 10.11 | GNU Emacs 25.1.1                  | Any               |
+| d12frosted   | OS X 10.12 | GNU Emacs 25.1.1                  | Any               |
 | NJBS         | Windows    | 24.5.1 / 25.0.92                  | Any               |
 
 * Layers
