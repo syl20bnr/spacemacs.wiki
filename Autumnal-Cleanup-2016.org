@@ -2,7 +2,7 @@
 
 /This cleanup is now over/ :end:
 
-Some statistics about the :fallen_leaf: [Autumnal Cleanup 2016](https://github.com/syl20bnr/spacemacs/wiki/Autumnal-Cleanup-2016) progress:
+Some statistics about the :fallen_leaf: [[https://github.com/syl20bnr/spacemacs/wiki/Autumnal-Cleanup-2016][Autumnal Cleanup 2016]] progress:
 
 Contributions:
 - gilbertw1: 230 (27.09%)
