@@ -58,6 +58,6 @@ them /too/ much.
 
 | Package     | Maintainer    |
 |-------------+---------------|
-| flycheck    | lunaryorn     |
+| flycheck    |               |
 | quelpa      | steckerhalter |
 | use-package | jwiegley      |
