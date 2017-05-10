@@ -10,6 +10,7 @@ in an useful way.
    - [[#if-load-time-is-a-problem][If load time is a problem]]
    - [[#debug-a-freezing-instance][Debug a freezing instance]]
  - [[#get-the-backtrace][Get the backtrace]]
+ - [[#debugging-segmentation-faults-with-gdb][Debugging segmentation faults with gdb]]
  - [[#dummy-example-of-a-good-bug-report][Dummy example of a good bug report]]
 
 * How to make a great bug report
@@ -153,6 +154,17 @@ sharing it on =gitter=, it's recommended to use a pastebin service.
 Note: If you have the `github` layer enabled, you can use ~M-m g g b~ to
 directly send the content of the buffer to a gist and get back it's URL. The URL
 is copied to the system clipboard so you can directly use it.
+
+* Debugging segmentation faults with =gdb=
+Here are the general steps to debug segfaults:
+
+1. Start emacs.
+2. In a terminal, find the PID of the emacs process: =ps aux | grep emacs | grep -v grep=
+3. Start =gdb= with: =gdb attach 12345= where =12345= is the PID of the emacs process from step 2. You might need to use =sudo= if =gdb= complains.
+4. While inside =gdb= press =c= (short from continue) and then enter (RET).
+5. Go to emacs and trigger the crash.
+6. Return to the =gdb= terminal and it should tell you that it received =SIGSEGV=. Type =bt= (short from backtrace) and copy paste it in an issue here, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
+
 
 * Dummy example of a good bug report
 
