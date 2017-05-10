@@ -165,6 +165,32 @@ Here are the general steps to debug segfaults:
 5. Go to emacs and trigger the crash.
 6. Return to the =gdb= terminal and it should tell you that it received =SIGSEGV=. Type =bt= (short from backtrace) and copy paste it in an issue here, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
 
+You might get a backtrace that looks like this:
+```
+#0  0x00000000004ae1f0 in  ()
+#1  0x00000000004b2472 in  ()
+#2  0x000000000041cd3a in  ()
+...
+```
+
+This is not really usefull since it does not contain function names. You can get them by installing emacs from source:
+
+```bash
+git clone https://github.com/emacs-mirror/emacs.git ~/emacs
+cd ~/emacs
+git checkout emacs-25.2
+./autogen.sh
+# The `--program-transform-name` flag ensures you don't screw your current ctags package.
+CFLAGS='-O2 -g3' ./configure --program-transform-name='s/^ctags$/ctags.emacs/'
+make
+sudo make install
+```
+
+You might also need a few extra packages installed, like =gcc=, =autoconf=, and =texinfo=. The =./autogen.sh= and =make= commands will give you hints about what is missing in their output.
+
+Make sure you do a =git checkout= with the same emacs version you currently have. You can also try to building master and check if the problems is reproducible there, maybe a fix was comitted but not released.
+
+The interesting part is: "CFLAGS='-O2 -g3'". You need the =-g3= flag for the debug symbols. The =-O2= flag is for performance, you can try compiling with =-O0= if you want to make your life easier while inspecting variable contents in =gdb= but emacs will move slowly.
 
 * Dummy example of a good bug report
 
