@@ -71,8 +71,9 @@ users).
 ![waffle_merged](img/waffle_merged.png)
 
 Finally when you push all the cherry-picked PRs to the develop branch you can
-use the `Merged` column to quickly navigate to the issue and close it with an
-explanation of what you did (optional) and the now familiar sentence:
+use the `Merged` column to quickly navigate to the issue using the little GitHub
+button on the card and close it with an explanation of what you did (optional)
+and the now familiar sentence:
 
 ```
 Thank you !
