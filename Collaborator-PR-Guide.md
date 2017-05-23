@@ -65,7 +65,7 @@ When you have finished cherry-picking the PR then move the card to the `Merged`
 column. You are not compelled to push the cherry-picked PR directly after moving
 the card to the `Merged` column, you can push them later, the important thing is
 to correctly move the cards to the `Merged` column to show other collaborators
-that this PR is moved (it shows also the tag `merged` for contributors and
+that this PR is merged (it shows also the tag `merged` for contributors and
 users).
 
 ![waffle_merged](img/waffle_merged.png)
