@@ -125,12 +125,7 @@ backtrace. Sometimes, even pressing `C-g` is not enough to escape the
 problematic behaviour.
 
 Emacs handle the system =SIGUSR2= signal for such cases. This tries, by acting
-at a lower level, to stop the problematic behaviour and enable the debugger. For
-this you have to use the following command on Linux:
-
-#+BEGIN_SRC shell
-pkill -SIGUSR2 emacs
-#+END_SRC
+at a lower level, to stop the problematic behaviour and enable the debugger.
 
 According to this [[http://emacs.1067599.n5.nabble.com/PATCH-Unconditional-quit-on-SIGUSR2-td220976.html][mailing list thread]], here is what this does:
 
@@ -139,6 +134,19 @@ When we receive it, we set debug-on-quit to t, inhibit-quit to nil, and
 quit-flag to t. These operations will force Emacs to stop at the next possible
 opportunity and display a backtrace. From here, users can save their work, and
 developers can figure out what caused the hang.
+#+END_QUOTE
+
+Here are the general steps to debug a freeze:
+
+1. Start emacs.
+2. In a terminal, find the PID of the emacs process: =ps aux | grep emacs | grep -v grep=
+3. Go to emacs and trigger the freeze.
+4. Return to the terminal and execute =kill -USR2 12345= where =12345= must be replaced with the PID of the emacs process from step 2.
+5. Retrun to emacs, you should see a window open with a backtrace. 
+6. Copy the backtrace in an issue, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
+
+#+BEGIN_QUOTE
+NOTE: The backtrace might contain null characters (seen as =^@= in eamcs). In that case you might not be able to copy paste it entirely. Save the backtrace in a file and upload it in the issue or email.
 #+END_QUOTE
 
 * Get the backtrace
@@ -160,10 +168,10 @@ Here are the general steps to debug segfaults:
 
 1. Start emacs.
 2. In a terminal, find the PID of the emacs process: =ps aux | grep emacs | grep -v grep=
-3. Start =gdb= with: =gdb attach 12345= where =12345= is the PID of the emacs process from step 2. You might need to use =sudo= if =gdb= complains.
+3. Start =gdb= with: =gdb attach 12345= where =12345= must be replaced with the PID of the emacs process from step 2. You might need to use =sudo= if =gdb= complains about ptrace.
 4. While inside =gdb= press =c= (short from continue) and then enter (RET).
 5. Go to emacs and trigger the crash.
-6. Return to the =gdb= terminal and it should tell you that it received =SIGSEGV=. Type =bt= (short from backtrace) and copy paste it in an issue here, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
+6. Return to the =gdb= terminal and it should tell you that it received =SIGSEGV=. Type =bt= (short from backtrace) and copy paste it in an issue, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
 
 You might get a backtrace that looks like this:
 ```
