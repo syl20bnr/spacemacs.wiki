@@ -18,14 +18,15 @@ This page list the persons who can help on specific fields of *Spacemacs* :rocke
 
 * Programming languages
 
-| Domain     | Gurus         | Regular contributors    |
-|------------+---------------+-------------------------|
-| go         | bogdanteleaga |                         |
-| haskell    | d12frosted    |                         |
-| lisp       | kingcons      |                         |
-| python     | cpaulik       |                         |
-| autohotkey | ralesi        |                         |
-| ruby       |               | brandoncc, robbyoconnor |
+| Domain     | Gurus           | Regular contributors    |
+|------------+-----------------+-------------------------|
+| go         | bogdanteleaga   |                         |
+| haskell    | d12frosted      |                         |
+| lisp       | kingcons        |                         |
+| python     | cpaulik         |                         |
+| autohotkey | ralesi          |                         |
+| ruby       |                 | brandoncc, robbyoconnor |
+| perl5      | CeleritasCelery |                         |
 
 * Installation-specific
 List of persons that will be happy to help on any installation-specific
