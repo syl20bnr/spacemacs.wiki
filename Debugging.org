@@ -146,7 +146,7 @@ Here are the general steps to debug a freeze:
 6. Copy the backtrace in an issue, between two lines that contain: =```= to display it as a block or in a bug report to the emacs mailing list.
 
 #+BEGIN_QUOTE
-NOTE: The backtrace might contain null characters (seen as =^@= in eamcs). In that case you might not be able to copy paste it entirely. Save the backtrace in a file and upload it in the issue or email.
+NOTE: The backtrace might contain null characters (seen as =^@= in emacs). In that case you might not be able to copy paste it entirely. Save the backtrace in a file and upload it in the issue or email.
 #+END_QUOTE
 
 * Get the backtrace
