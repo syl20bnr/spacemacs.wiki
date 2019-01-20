@@ -1,8 +1,8 @@
 This guide is for collaborators. It describes the Pull Requests merging
-procedure using [Magit][], [magit-gh-pulls][] and [Waffle.io][].
+procedure using [Magit][], [Forge][] and [Waffle.io][].
 
 ## Overview
-We don't use the GitHub green button to merge, squash or rebase a PR. Instead we
+We don't use the GitHub green button to merge or squash a PR. Instead we
 work with PR offline, editing history and fixing things in new commits. When
 everything is OK we push to the develop branch all the commits at once.
 
@@ -10,30 +10,42 @@ This strategy allow us to concentrate on the PR content instead of the form,
 i.e. a PR does not need to be perfect to be merged since we can fix the form
 offline and push all the commits at once.
 
+But if a PR is indeed perfectly done, then the rebase button is a viable option,
+although you should reserve this option for very small or trivial changes.
+
 In this document we'll see how to work offline with PR using [Magit][] and its
-extension [magit-gh-pulls][].
+[Forge][] extension.
 
 This approach has a big downside though: several collaborators could work on the
 same PR at the same time. To fix this we use [Waffle.io][] to flag PRs that are
 being merged.
 
-## Working with PRs using magit-gh-pulls
-[magit-gh-pulls][] comes with the GitHub layer. Once installed press `#g` in
-Magit status buffer to fetch all the PRs.
+## Working with PRs using forge
+[Forge][] comes with the GitHub layer. Once installed you need to set it up with a
+[GitHub personal access token](https://magit.vc/manual/ghub/Getting-Started.html#Getting-Started) 
+after which you can do a `M-x forge-pull` in the Magit status buffer to fetch all the PRs.
 
-On a given PR use `#f` to fetch its commits and expand the PR with `TAB`.
-Cherry-pick all the commits at once by selecting them all and press `AA RET`. In
-case of conflicts, first resolve them by editing the files and staging them,
-then continue the cherry-picking operation with `AA`. If there is any issue
-abort with `Aa`.
+Now you can follow this patter:
+- open magit with `SPC g s`
+- checkout a PR with `b y` and searching it by name or ID
+- donate all commits to develop by doing `A d` and selecting your current branch first
+and the develop branch second
+- switch to the develop branch by pressing `b b` and selecting it
+- delete the PR branch and remote by doing `b x` and selecting it
 
-It is also possible to pull the PR commits into a new branch but I rarely use
-that and cherry-pick directly into develop branch, I then revert to older commit
-if needed.
+*Tip:* [Forge][] can be a bit slow especially on a project with a lot of issues/PRs
+like this one, and you might also encounter bugs. To help you in these situations
+remember you still have the option of downloading patches with `wget` or `curl`
+and applying them with `git am`. To do this, get the link to the PR from GitHub
+and append `.patch` to it:
 
-*Tip:* magit-gh-pulls can be pretty slow since we have a lot of pending PRs. I
-often open two Emacs so I can work wit a Magit status without all the PRs
-loaded.
+```sh
+wget https://github.com/syl20bnr/spacemacs/pull/10684.patch
+#                                                   [______]
+#                                                      ^
+#--------- remember to add the .patch at the end ------|
+git am 10684.patch
+```
 
 ## Using Waffle.io to better collaborate
 [Waffle.io][] is a great project management service based on GitHub issue tags.
@@ -76,15 +88,13 @@ button on the card and close it with an explanation of what you did (optional)
 and the now familiar sentence:
 
 ```
-Thank you !
+Thank you!
 Cherry-picked into develop branch, you can safely delete your branch.
 ```
 
-*Tip:* You can use the `save reply` feature of GitHub to save this sentence.
-
-![github_saved_reply](img/github_saved_reply.png)
+*Tip:* You can use the [save reply](https://github.blog/2016-03-29-saved-replies/) feature of GitHub to save this sentence.
 
 [Magit]: https://magit.vc/
-[magit-gh-pulls]: https://github.com/sigma/magit-gh-pulls
+[Forge]: https://github.com/magit/forge
 [Waffle.io]: https://waffle.io
 [waffle-project]: https://waffle.io/syl20bnr/spacemacs
