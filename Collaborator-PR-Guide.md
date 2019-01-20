@@ -25,7 +25,7 @@ being merged.
 [GitHub personal access token](https://magit.vc/manual/ghub/Getting-Started.html#Getting-Started) 
 after which you can do a `M-x forge-pull` in the Magit status buffer to fetch all the PRs.
 
-Now you can follow this patter:
+Now you can follow this pattern:
 - open magit with `SPC g s`
 - checkout a PR with `b y` and searching it by name or ID
 - donate all commits to develop by doing `A d` and selecting your current branch first
