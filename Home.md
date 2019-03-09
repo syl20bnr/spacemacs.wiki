@@ -38,7 +38,7 @@ have a quick look at all of these if you want to start contributing.
 
 |                       | Page                      | Usage                                    |
 | ---                   | ---                       | ----                                     |
-| :seedling: :blossom:  | [[Spring Cleanup 2019]]  | Organization of a spring cleanup for 2019 |
+| :seedling: :blossom:  | [Spring Cleanup 2019](https://github.com/syl20bnr/spacemacs/wiki/%F0%9F%8C%B1-%F0%9F%8C%BC---Spring-Cleaning-2019)  | Organization of a spring cleanup for 2019 |
 
 # Old pages
 
