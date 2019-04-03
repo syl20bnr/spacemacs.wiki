@@ -13,3 +13,4 @@ Before starting to collect issues, a [sane scheme](https://medium.com/@dave_lunn
 ## Volunteers List
 - [@gcentauri](https://github.com/gcentauri)
 - [@nnungest](https://github.com/nnungest)
+- [@humanfactors](https://github.com/humanfactors)
