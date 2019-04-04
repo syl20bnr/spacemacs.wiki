@@ -14,3 +14,4 @@ Before starting to collect issues, a [sane scheme](https://medium.com/@dave_lunn
 - [@gcentauri](https://github.com/gcentauri)
 - [@nnungest](https://github.com/nnungest)
 - [@humanfactors](https://github.com/humanfactors)
+- [@beyondpie](https://github.com/beyondpie) 
