@@ -32,3 +32,10 @@ If you use tmux, you need to make sure you installed a version with truecolor su
 set -g default-terminal "xterm-24bit"
 set -g terminal-overrides ',xterm-24bit:Tc'
 ```
+
+Also, make sure you have utf8 language variables if you want all characters to display correctly. For example:
+```bash
+export LC_ALL=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANGUAGE=en_US.UTF-8
+```
