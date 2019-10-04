@@ -17,7 +17,7 @@ Execute the following command:
 tic -x -o ~/.terminfo xterm-24bit.terminfo
 ```
 
-Now you can set your `$TERM` varaible to `xterm-24bit`:
+Now you can set your `$TERM` variable to `xterm-24bit`:
 ```bash
 export TERM=xterm-24bit
 ```
