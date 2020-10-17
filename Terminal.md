@@ -14,7 +14,7 @@ xterm-24bit|xterm with 24-bit direct color mode,
 
 Execute the following command:
 ```bash
-tic -x -o ~/.terminfo xterm-24bit.terminfo
+/usr/bin/tic -x -o ~/.terminfo xterm-24bit.terminfo
 ```
 
 Now you can set your `$TERM` variable to `xterm-24bit`:
