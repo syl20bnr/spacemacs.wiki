@@ -39,3 +39,7 @@ export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
 export LANGUAGE=en_US.UTF-8
 ```
+
+# Emacs 28
+
+[Emacs 28](https://github.com/emacs-mirror/emacs/blob/master/etc/NEWS.28#L179-L183) can support 24-bit color TTY without terminfo database by setting `COLORTERM=truecolor` in the environment.
