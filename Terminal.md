@@ -33,6 +33,22 @@ set -g default-terminal "xterm-24bit"
 set -g terminal-overrides ',xterm-24bit:Tc'
 ```
 
+For tmux you can also create a variant of the tmux-256color instead of xterm-256color terminfo like so:
+
+```bash
+$ cat <<EOF > ~/tmux-24bit.terminfo
+tmux-24bit|tmux with 24-bit direct color mode,
+   use=tmux-256color,
+   sitm=\E[3m,
+   ritm=\E[23m,
+   setb24=\E[48;2;%p1%{65536}%/%d;%p1%{256}%/%{255}%&%d;%p1%{255}%&%dm,
+   setf24=\E[38;2;%p1%{65536}%/%d;%p1%{256}%/%{255}%&%d;%p1%{255}%&%dm,
+EOF
+/usr/bin/tic -x -o ~/.terminfo xterm-24bit.terminfo
+```
+
+and use `set -g default-terminal tmux-24bit` in ~/.tmux.conf.
+
 Also, make sure you have utf8 language variables if you want all characters to display correctly. For example:
 ```bash
 export LC_ALL=en_US.UTF-8
