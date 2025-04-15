@@ -106,6 +106,21 @@ emacs --debug-init
 The =debug-on-error= mode stays activated after the initialization, so no need
 to use ~SPC t D~ afterward to debug errors.
 
+In Emacs 30 or later, errors that are caught by Spacemacs during startup no
+longer trigger the debugger when the =--debug-init= flag is set.
+In order to obtain a backtrace you need to add the following to =dotspacemacs/user-init=:
+
+#+begin_src emacs-lisp
+  (setq debug-on-error t)
+#+end_src
+
+Additionally, in the rare case where the type of the error is one of those
+listed in =debug-ignored-errors=, you need to remove it from the list, for example:
+
+#+begin_src emacs-lisp
+  (setq debug-ignored-errors (delq 'buffer-read-only debug-ignored-errors))
+#+end_src
+
 ** If load time is a problem
 If part of the issue is the amount of time spacemacs takes to load, you can
 launch emacs with the command
