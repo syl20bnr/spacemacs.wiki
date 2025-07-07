@@ -1,1 +1,1 @@
-*From Spacemacs, with :heart:*
+_**Spacemacs** is lovingly crafted with **Free Software** 👾 ❤️ 🐃_
